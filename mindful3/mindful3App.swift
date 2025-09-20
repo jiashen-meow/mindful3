@@ -6,12 +6,25 @@
 //
 
 import SwiftUI
+import FamilyControls
 
 @main
-struct mindful3App: App {
+struct MindfulApp: App {
+    let center = AuthorizationCenter.shared
+    
     var body: some Scene {
         WindowGroup {
             ContentView()
+                .onAppear {
+                    Task {
+                        do {
+                            try await center.requestAuthorization(for: .individual)
+                            print("Authorization granted")
+                        } catch {
+                            print("Failed to enroll user with error: \(error)")
+                        }
+                    }
+                }
         }
     }
 }
