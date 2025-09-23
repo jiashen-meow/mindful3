@@ -50,6 +50,7 @@
 		3AFBAF6F2E7E9A47009F0990 /* Exceptions for "mindfulReportExtension" folder in "mindful3" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
+				FriendAppReportView.swift,
 				TotalActivityView.swift,
 			);
 			target = 3AFBAF1C2E7E9911009F0990 /* mindful3 */;

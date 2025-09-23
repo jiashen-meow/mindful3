@@ -16,6 +16,8 @@ extension DeviceActivityReport.Context {
     // your extension's corresponding DeviceActivityReportScene to render the contents of the
     // report.
     static let totalActivity = Self("Total Activity")
+    static let friendAppActivity = Self("Friend App Activity")
+    static let foulAppActivity = Self("Foul App Activity")
 }
 
 struct TotalActivityReport: DeviceActivityReportScene {

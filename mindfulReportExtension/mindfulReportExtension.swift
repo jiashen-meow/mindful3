@@ -16,6 +16,13 @@ struct mindfulReportExtension: DeviceActivityReportExtension {
         TotalActivityReport { totalActivity in
             TotalActivityView(totalActivity: totalActivity)
         }
-        // Add more reports here...
+        
+        friendAppReport { friendAppReport in
+            FriendAppReportView(friendAppReport: friendAppReport)
+        }
+        
+        foulAppReport { foulAppReport in
+            FoulAppReportView(foulAppReport: foulAppReport)
+        }
     }
 }

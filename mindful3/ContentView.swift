@@ -8,13 +8,15 @@
 import SwiftUI
 import DeviceActivity
 import FamilyControls
-import ManagedSettings
+internal import ManagedSettings
 
 extension DeviceActivityReport.Context {
     // If your app initializes a DeviceActivityReport with this context, then the system will use
     // your extension's corresponding DeviceActivityReportScene to render the contents of the
     // report.
     static let totalActivity = Self("Total Activity")
+    static let friendAppActivity = Self("Friend App Activity")
+    static let foulAppActivity = Self("Foul App Activity")
 }
 
 struct ContentView: View {
